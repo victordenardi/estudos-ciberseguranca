@@ -54,5 +54,6 @@ Triagem de hardware voltada a evitar falhas de inicialização e gargalos antes 
 - **Hipótese inicial:**
 
 ## Comandos Executados
+
 ```bash
-# comando
+grep "21:43" /var/log/network.log
