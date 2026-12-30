@@ -1,3 +1,4 @@
+```text
 ├── README.md
 ├── labs/
 │   ├── linux-fundamentals-part-2.md
