@@ -1,11 +1,3 @@
-```text
-├── README.md
-├── labs/
-│   ├── linux-fundamentals-part-2.md
-│   ├── forensics-cb-0047.md
-│   └── forensics-br-2047.md
-└── templates/
-    └── incident-note.md
 # Caderno de Estudos — Cibersegurança e Linux
 
 Registros práticos de laboratórios do **TryHackMe**, com foco em linha de comando Linux, triagem de hardware e correlação inicial de evidências.
@@ -43,7 +35,7 @@ Triagem de hardware voltada a evitar falhas de inicialização e gargalos antes 
 - Alinhar o perfil da máquina à carga de trabalho.
 
 ## Resultado
-- Flag registrada: `THM{c0ld_b00t_c0mpl3t3}`
+- Flag registrada: `THM{c0ld_b00t_c0mpl3t3}`-
 - # Forensics Labs — Caso BR-2047
 
 ## Timeline e Correlação
@@ -64,11 +56,3 @@ Triagem de hardware voltada a evitar falhas de inicialização e gargalos antes 
 ## Comandos Executados
 ```bash
 # comando
-IP / Hash / Usuário / Caminho:
-### Como aplicar de uma vez no terminal
-```bash
-mkdir -p labs templates
-git status
-  git add README.md labs/ templates/
-git commit -m "refactor(repo): split README into labs/ index and add incident template"
-git push
