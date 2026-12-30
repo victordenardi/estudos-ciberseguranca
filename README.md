@@ -63,3 +63,43 @@ Repositório dedicado às minhas anotações práticas, comandos e resumos de la
 | `>` | Redirecionamento (Sobrescrever) | Grava a saída do comando em um arquivo, substituindo o conteúdo existente. | `echo "TryHackMe" > thm` |
 | `>>` | Redirecionamento (Anexar) | Adiciona a saída do comando ao final de um arquivo sem apagar o conteúdo anterior. | `echo "thm" >> thm` |
 
+
+ ---
+
+## 2. Linux Fundamentals Part 2
+
+* **Navegação e Sistema de Ficheiros (`Task 5`):** `THM{FILESYSTEM}`
+* **Operações e Cópia de Ficheiros (`Task 6`):** `THM{COPY-MASTER}`
+* **Privilégios e Troca de Utilizador (`Task 7`):** `THM{SU_USER2}`
+
+---
+
+## 3. Forensics Labs — Hardware Triage (`CB-0047`)
+
+* **Flag:** `THM{c0ld_b00t_c0mpl3t3}`
+* **Lições de Triagem:**
+  * Evitar discos mecânicos (`HDD`) no arranque para garantir desempenho adequado.
+  * Validar compatibilidade de componentes para evitar falhas de `POST`.
+  * Garantir conectividade de rede funcional.
+  * Adequar o perfil de hardware à carga de trabalho exigida pela tarefa.
+
+---
+
+## 4. Forensics Labs — Vídeo, Rede e Perfil (`BR-2047`)
+
+### Task 1 — Reparação de Vídeo 4K (`Video Processor`)
+* **Gargalos de Hardware:**
+  * **Portátil:** falhou por não ter capacidade térmica/sustentada para processamento pesado de vídeo 4K.
+  * **Desktop comum:** falhou por não possuir poder gráfico suficiente.
+  * **Estação adequada (GPU dedicada):** processamento concluído com sucesso (`1920x1440`, `29.97 FPS`, `8-bit`, `H.264`, duração `00:00:29:22`, `892` frames)[cite: 4].
+* **Evidência Visual:** `CAM 07 - OFFICE` registada em `2025-05-18 21:43:27` (frame `123/892`), mostrando adulteração física num gabinete de PC[cite: 4].
+
+### Correlação de Rede (`office-server`)
+* **Comando executado:** `grep "21:43" /var/log/network.log`[cite: 5]
+* **Indicador de Compromisso (IoC):** `Hacker IP: 197.45.82.16`[cite: 5]
+
+### Task 3 — Recuperação de Perfil de Navegador (`evidence_alias.txt`)
+* **Método:** aquisição forense no local (*meeting room*) ligando um portátil a bateria diretamente ao computador danificado[cite: 6].
+* **Metadados do Processo:** Caso `BR-2047`, data `11-05-2025`, equipa `Forensics Unit 7`[cite: 7].
+* **Indicador Extraído:** `Hacker Alias: GHOST FOX` (anexado ao *case file*)[cite: 7].
+
